@@ -1,3 +1,1 @@
-ผ่าน node --check: index.html, admin.html, Code.gs, sw.js
-ผ่านการทดสอบตัวตรวจจับ 9 กรณี: รหัสมีศูนย์นำหน้า, เลขประชาชนมีขีด, ชื่อมีช่องว่างซ้ำ, เลขไทย และข้อมูลผิดรูปแบบ 5 กรณี
-ยังไม่ได้ทดสอบเบราว์เซอร์หรือ Google Sheets จริง
+JavaScript inline scripts and sw.js: node --check passed. Version comparison: 5 cases passed. Live GitHub Pages, browser update lifecycle and Apps Script: not tested. Backend unchanged.
