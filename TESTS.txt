@@ -1,10 +1,9 @@
-PASS validDate133('2028-02-29')
-PASS !validDate133('2027-02-29')
-PASS !validDate133('2027-04-31')
-PASS phone132('812345678')==='0812345678'
-PASS phone132('0812345678')==='0812345678'
-PASS requestKey133('abc').length===64
-PASS requestKey133('abc')===requestKey133('abc')
-PASS requestKey133('abc')!==requestKey133('abcd')
-PASS !isOpen({open:'FALSE'})
-PASS isOpen({open:'TRUE'})
+index: unique HTML IDs
+index: JS syntax passed
+admin: unique HTML IDs
+admin: JS syntax passed
+sw.js: syntax passed
+backend/Code.gs: syntax passed
+Manifest icon paths and version: passed
+Browser UI: not tested; Chromium navigation to localhost blocked by administrator policy.
+Live Apps Script, Sheets, installed PWA, concurrent requests: not tested.

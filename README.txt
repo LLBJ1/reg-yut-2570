@@ -1,13 +1,21 @@
-BJ1 YUTTHAHATTHI 2570 V1.3.3 — Stability update
+BJ1 YUTTHAHATTHI 2570 — V1.3.4 FULL
 
-อัปเกรดจาก V1.3.2:
-1. ปิดรับสมัครชั่วคราว สำรอง Google Sheets และ Code.gs เดิม
-2. นำ backend/Code.gs ไปวางแทนโค้ดเดิมใน Apps Script ที่ผูกกับชีตเดิม กด Save แล้ว Run setup จาก Editor
-   หากแจ้งหัวคอลัมน์ไม่ตรง ให้หยุดและตรวจสอบกับข้อมูลสำรอง ห้ามลบหรือย้ายคอลัมน์เพื่อฝืนให้ผ่าน
-   setup เพิ่มชีต Practices และรักษาคอลัมน์ A:W เดิม; กู้เลขศูนย์เฉพาะเบอร์มือถือที่ตรงรูปแบบ
-3. Deploy > Manage deployments > Edit > New version > Deploy ใช้ deployment เดิม
-4. อัปโหลด index.html, admin.html, manifest.webmanifest, sw.js, version.json และ icon-180.png, icon-192.png, icon-512.png ที่ root GitHub (ไม่ต้องอัปโหลด backend)
-5. เปิดหน้าใหม่และทดสอบด้วยข้อมูลสมมติ ก่อนเปิดรับสมัครอีกครั้ง
+อัปเกรดจาก V1.3.3 โดยตรง
+1. ปิดรับสมัครชั่วคราวและสำรอง Google Sheets กับ Code.gs เดิม
+2. นำ backend/Code.gs ไปแทนที่ใน Apps Script ที่ผูกกับชีตเดิม กด Save และ Run setup
+   setup เพิ่มคอลัมน์ G (detail) ใน Practices หากว่าง และตรวจหัวคอลัมน์ก่อนแก้ไข หากพบข้อความโครงสร้างไม่ตรง ให้หยุดตรวจสอบ ห้ามลบข้อมูลเพื่อฝืนให้ผ่าน
+3. ไม่ต้อง resetAdminCredential หากใช้บัญชีเดิม
+4. Deploy > Manage deployments > Edit > New version > Deploy ใช้ deployment เดิม
+5. อัปโหลด index.html, admin.html, manifest.webmanifest, sw.js, version.json, icon-180.png, icon-192.png, icon-512.png ที่ root GitHub Pages ไม่อัปโหลด backend
+6. ทดสอบด้วยข้อมูลสมมติก่อนเปิดรับสมัคร
+
+V1.3.4:
+- หน้าค้นหาไม่มีช่องรหัสเข้าถึง ใช้ข้อมูลค้นหาและเบอร์โทรดูสถานะ; เปิดรายละเอียด/แก้ไขผ่านหน้าต่างยืนยันรหัสเดิมแยกต่างหาก ไม่มี SMS OTP หรือบัญชีนักเรียนที่เชื่อมต่อจริง
+- Sidebar ย่อได้, เมนูด้านล่างมือถือ, ตารางกระชับและการ์ด, รายการต่อหน้า 10/25/50/100, รายละเอียดใน dialog, สถานะรายบุคคลและหลายคน
+- Toggle Switch ส่งค่า TRUE/FALSE เดิมไปยัง API
+- ฝึกซ้อม: แยกวันที่และเวลา, แสดง พ.ศ. ในตัวอย่าง, รายละเอียดเพิ่มเติม, เก็บย้อนหลังโดยซ่อนแทนลบถาวร, ตรวจรายการซ้ำที่หัวข้อ/เวลา/สถานที่ตรงกัน, เช็กชื่อรายกำหนดการ
+- ยังคงรูปแบบ date picker ของระบบปฏิบัติการ วันที่แสดงในตัวควบคุมอาจเป็น ค.ศ. ขึ้นกับเครื่อง
+- เมนูคัดกรองและส่งออกรวมไว้ในหน้ารายชื่อ
 
 ข้อกำหนด: เบอร์มือถือ 10 หลัก เริ่ม 06, 08, 09; การค้นหาสถานะใช้เบอร์โทร แต่การดูข้อมูลละเอียดและแก้ไขต้องใช้รหัสเข้าถึงเดิม ไม่ใช่ SMS OTP
 ถังขยะ: ใบสมัครที่ลบสามารถสมัครใหม่ได้; กู้คืนเป็นรอตรวจสอบเมื่อไม่ซ้ำและโควตายังเหลือ
@@ -19,4 +27,4 @@ Timeout: 25 วินาที; หากส่งไม่สำเร็จ �
 PWA: มี version.json แจ้งเตือนเมื่อเวอร์ชันเปลี่ยน ไม่เก็บข้อมูลส่วนบุคคลแบบออฟไลน์
 Audit: หากเขียน log ไม่สำเร็จจะบันทึก error ใน Apps Script executions แทนการแจ้งว่าการบันทึกใบสมัครล้มเหลว
 
-การทดสอบ: ตรวจ syntax ของ JS/Code.gs/sw.js, ID ซ้ำ, URL, manifest icon path, ทดสอบฟังก์ชันวันที่/โทรศัพท์/request key ด้วย Node mock (TESTS.txt). ยังไม่ได้ทดสอบ deployment จริง, browser UI จริง, concurrent requests หรือ Apps Script quota.
+การทดสอบ: ตรวจ syntax, ID, manifest และ URL ตาม TESTS.txt เท่านั้น ไม่ได้ทดสอบ UI ใน Chromium เนื่องจากการเปิด localhost ถูกบล็อก และไม่ได้ทดสอบ Apps Script/Sheets จริง, PWA ที่ติดตั้งแล้ว หรือ concurrent requests.
