@@ -1,9 +1,3 @@
-index: unique HTML IDs
-index: JS syntax passed
-admin: unique HTML IDs
-admin: JS syntax passed
-sw.js: syntax passed
-backend/Code.gs: syntax passed
-Manifest icon paths and version: passed
-Browser UI: not tested; Chromium navigation to localhost blocked by administrator policy.
-Live Apps Script, Sheets, installed PWA, concurrent requests: not tested.
+ผ่าน node --check: index.html, admin.html, Code.gs, sw.js
+ผ่านการทดสอบตัวตรวจจับ 9 กรณี: รหัสมีศูนย์นำหน้า, เลขประชาชนมีขีด, ชื่อมีช่องว่างซ้ำ, เลขไทย และข้อมูลผิดรูปแบบ 5 กรณี
+ยังไม่ได้ทดสอบเบราว์เซอร์หรือ Google Sheets จริง
