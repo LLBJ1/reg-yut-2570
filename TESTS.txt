@@ -1,1 +1,5 @@
-JavaScript inline scripts and sw.js: node --check passed. Version comparison: 5 cases passed. Live GitHub Pages, browser update lifecycle and Apps Script: not tested. Backend unchanged.
+V1.3.9
+Node syntax: index.html, admin.html, Code.gs passed.
+13 assertions passed
+Normalization and matching: Thai digits, leading zero, formatted phone, +66, all three search types, wrong phone, ambiguous and deleted rows.
+No live Apps Script or Google Sheets integration test.
