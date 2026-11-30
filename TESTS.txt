@@ -1,0 +1,10 @@
+PASS validDate133('2028-02-29')
+PASS !validDate133('2027-02-29')
+PASS !validDate133('2027-04-31')
+PASS phone132('812345678')==='0812345678'
+PASS phone132('0812345678')==='0812345678'
+PASS requestKey133('abc').length===64
+PASS requestKey133('abc')===requestKey133('abc')
+PASS requestKey133('abc')!==requestKey133('abcd')
+PASS !isOpen({open:'FALSE'})
+PASS isOpen({open:'TRUE'})
