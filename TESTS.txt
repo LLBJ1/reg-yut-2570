@@ -1,5 +1,1 @@
-V1.3.9
-Node syntax: index.html, admin.html, Code.gs passed.
-13 assertions passed
-Normalization and matching: Thai digits, leading zero, formatted phone, +66, all three search types, wrong phone, ambiguous and deleted rows.
-No live Apps Script or Google Sheets integration test.
+JavaScript syntax checks: index.html, admin.html, sw.js passed. Live browser and GAS not tested. Backend unchanged from 1.4.2.
