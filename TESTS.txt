@@ -1,1 +1,3 @@
-JavaScript syntax checks: index.html, admin.html, sw.js passed. Live browser and GAS not tested. Backend unchanged from 1.4.2.
+PASS: Node syntax check Code.gs, sw.js and inline JavaScript in both HTML files.
+PASS: mock test phone normalization (5 formats), preview no writes, backup before writes, phone restoration, unchanged status and parent name, repeat preview no changes, format before append including row expansion.
+Not tested: live Apps Script/Google Sheets, browser, deployment or actual school records.
