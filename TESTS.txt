@@ -1,3 +1,5 @@
-PASS: Node syntax check Code.gs, sw.js and inline JavaScript in both HTML files.
-PASS: mock test phone normalization (5 formats), preview no writes, backup before writes, phone restoration, unchanged status and parent name, repeat preview no changes, format before append including row expansion.
-Not tested: live Apps Script/Google Sheets, browser, deployment or actual school records.
+index: JS syntax, unique HTML IDs, version marker PASS
+admin: JS syntax, unique HTML IDs, version marker PASS
+Code.gs and sw.js syntax PASS
+Batch handler mock: 6 checks PASS (4 states, reject unapproved, reject duplicate; preserve prior dates)
+Browser test BLOCKED: Chromium navigation ERR_BLOCKED_BY_ADMINISTRATOR; actual UI interactions and real Apps Script/Sheets NOT verified.
